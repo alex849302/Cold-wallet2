@@ -1,0 +1,51 @@
+{
+  "name": "vaultx-cold-wallet",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "server:dev": "node --watch server/index.js",
+    "gen:secrets": "node scripts/gen-secrets.mjs",
+    "db:dev": "node server/db/dev-postgres.js",
+    "db:migrate": "node server/db/migrate.js",
+    "db:seed": "node server/db/seed.js",
+    "db:bootstrap-prod": "node server/db/bootstrap-prod.js",
+    "db:restore-admin": "node server/db/restore-admin.js",
+    "db:encrypt-keystores": "node server/db/encrypt-keystores.js",
+    "db:clean-users": "node server/db/clean-users.js",
+    "db:backfill": "node server/db/backfill-wallets.js",
+    "db:backfill-sol-btc": "node server/db/backfill-sol-btc.js",
+    "db:rederive": "node server/db/rederive-addresses.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "@trustwallet/wallet-core": "^4.6.15",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "ethers": "^6.17.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.344.0",
+    "nodemailer": "^9.0.1",
+    "pg": "^8.21.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tronweb": "^6.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.18",
+    "embedded-postgres": "^18.4.0-beta.17",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1",
+    "vite": "^5.1.4"
+  }
+}
